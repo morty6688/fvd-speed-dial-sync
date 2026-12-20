@@ -1,5 +1,7 @@
 # FVD Speed Dial 同步器
 
+[English](README.en.md)
+
 Windows 本地工具。这个目录存放同步器代码。一个 GitHub 私有仓库可保存多个 Chrome 配置的拨号快照和提交历史。
 
 ## 开始使用
@@ -27,9 +29,11 @@ Windows 本地工具。这个目录存放同步器代码。一个 GitHub 私有�
 
 ## 配置与快照
 
-同一个私有仓库内，各配置分别使用 `profiles/Default.json`、`profiles/Profile 1.json`、`profiles/Profile 2.json` 等文件。两台电脑要同步同一份快照时，请选目录名相同的配置。点「显示名称」可把 `Profile 1` 显示成 `work profile (Profile 1)`。显示名称保存在本机，GitHub 文件按 Chrome 目录名保存。
+同一个私有仓库内，各配置分别使用 `fvd-speed-dial/profiles/Default.json`、`fvd-speed-dial/profiles/Profile 1.json`、`fvd-speed-dial/profiles/Profile 2.json` 等文件。两台电脑要同步同一份快照时，请选目录名相同的配置。点「显示名称」可把 `Profile 1` 显示成 `work profile (Profile 1)`。显示名称保存在本机，GitHub 文件按 Chrome 目录名保存。
 
-旧版根目录的 `dials.json` 可继续作为备份。所选配置还没有对应快照时，拉取会询问是否预览旧版文件，请先核对它属于哪个配置。要建立分开的文件，从各配置分别执行一次「拨号推送」。
+升级前，把仓库根目录的 `profiles/` 整个移到 `fvd-speed-dial/profiles/`。如有旧版 `dials.json`，将其移到 `fvd-speed-dial/dials.json`。同步器只读写这个子目录里的快照，其他个人数据可放在同一私有仓库的其他目录下。
+
+所选配置还没有对应快照时，拉取会询问是否预览旧版文件，请先核对它属于哪个配置。要建立分开的文件，从各配置分别执行一次「拨号推送」。
 
 同步内容包括分组、拨号、顺序及远程缩略图配置。本机的缓存图像、屏蔽规则、FVD 设置和 GitHub 凭据存于本机。已匹配的拨号保留本机的点击数和可复用缩略图。Chrome 配置里的 FVD 需要先打开过一次。运行环境需要 Windows PowerShell 5.1、支持通过本地接口加载临时扩展的新版 Chrome，以及 GitHub CLI。
 

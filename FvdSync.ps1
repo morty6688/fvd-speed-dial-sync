@@ -479,7 +479,7 @@ $pull.Add_Click({
         if (-not $remote.Document) {
             $legacy = Get-FvdRemoteDocument $repo $selected -Legacy
             if (-not $legacy.Document) { throw "仓库里还没有 $($remote.Path)。请先在主电脑选中此配置，再点「拨号推送」。" }
-            if (-not (Confirm-SyncAction "仓库里还没有 $($remote.Path)，但有旧版 dials.json。旧版没有记录来源配置。`n`n如果你确认它属于 $selected，点确定查看差异。")) {
+            if (-not (Confirm-SyncAction "仓库里还没有 $($remote.Path)，但有旧版 $($legacy.Path)。旧版没有记录来源配置。`n`n如果你确认它属于 $selected，点确定查看差异。")) {
                 Set-SyncStatus '已取消预览旧版快照。'
                 return
             }

@@ -107,15 +107,15 @@ function Get-FvdRepositoryInfo {
 }
 
 function Get-FvdSnapshotPath {
-    param([string]$Profile)
+    param([string]$Profile, [switch]$Legacy)
     if ($Profile -cnotmatch '^(Default|Profile [0-9]+)$') { throw 'Select a valid Chrome profile directory.' }
-    "profiles/$Profile.json"
+    $file = if ($Legacy) { 'dials.json' } else { "profiles/$Profile.json" }
+    "fvd-speed-dial/$file"
 }
 
 function Get-FvdRemoteDocument {
     param([string]$Repository, [string]$Profile, [switch]$Legacy)
-    $path = Get-FvdSnapshotPath $Profile
-    if ($Legacy) { $path = 'dials.json' }
+    $path = Get-FvdSnapshotPath $Profile -Legacy:$Legacy
     $repo = Get-FvdRepositoryInfo $Repository
     $branch = [uri]::EscapeDataString($repo.Branch)
     $encoded = ($path.Split('/') | ForEach-Object { [uri]::EscapeDataString($_) }) -join '/'
