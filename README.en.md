@@ -29,4 +29,4 @@ Before a pull or restore, the tool backs up FVD IndexedDB under `FvdSpeedDialSyn
 
 ## License
 
-The sync tool is available under the [MIT license](LICENSE).
+The sync tool is available under the [MITNC-1.0](LICENSE).

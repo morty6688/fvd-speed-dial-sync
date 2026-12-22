@@ -47,4 +47,4 @@ Windows 本地工具。这个目录存放同步器代码。一个 GitHub 私有�
 
 ## 许可证
 
-同步器代码采用 [MIT 许可证](LICENSE)。
+同步器代码采用 [MITNC-1.0](LICENSE)。
