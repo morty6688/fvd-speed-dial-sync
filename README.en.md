@@ -1,5 +1,7 @@
 # FVD Speed Dial Sync
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](https://github.com/the-shop/mitnc)
+
 [中文](README.md)
 
 This Windows tool syncs dial snapshots for multiple Chrome profiles through a private GitHub repository. Git preserves the snapshot history.

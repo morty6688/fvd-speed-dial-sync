@@ -1,5 +1,7 @@
 # FVD Speed Dial 同步器
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](https://github.com/the-shop/mitnc)
+
 [English](README.en.md)
 
 Windows 本地工具。这个目录存放同步器代码。一个 GitHub 私有仓库可保存多个 Chrome 配置的拨号快照和提交历史。
